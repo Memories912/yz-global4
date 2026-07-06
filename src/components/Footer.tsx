@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import { motion } from 'motion/react';
 import { Send, Mail, MessageCircle } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
