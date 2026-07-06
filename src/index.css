@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif;
+  background-color: #F7FAFC;
+  color: #102A43;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(0, 167, 196, 0.2);
+  color: #102A43;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(203, 213, 225, 0.8);
+    border-radius: 22px;
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.06);
+  }
+
+  .glass-card-hover {
+    transition: all 0.3s ease;
+  }
+
+  .glass-card-hover:hover {
+    border-color: #00A7C4;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.1);
+    transform: translateY(-2px);
+  }
+
+  .bg-grid {
+    background-image:
+      linear-gradient(rgba(203, 213, 225, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(203, 213, 225, 0.08) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .bg-glow {
+    background: radial-gradient(ellipse at 50% 0%, rgba(0, 167, 196, 0.06) 0%, transparent 60%);
+  }
+
+  .bg-glow-blue {
+    background: radial-gradient(ellipse at 50% 0%, rgba(37, 99, 235, 0.05) 0%, transparent 60%);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #00A7C4, #2563EB);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .line-flow {
+    background: linear-gradient(90deg, transparent, #00A7C4, transparent);
+    background-size: 200% 100%;
+    animation: lineFlow 3s ease-in-out infinite;
+  }
+
+  @keyframes lineFlow {
+    0%, 100% { background-position: -200% 0; }
+    50% { background-position: 200% 0; }
+  }
+}
